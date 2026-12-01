@@ -1,0 +1,12 @@
+{
+  "name": "stockroom-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-30",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

@@ -52,7 +52,7 @@ Everything else in this bootcamp builds on a server that is reachable over the i
 
 ## What you will build
 
-A server with a `greet` tool and a second `get_time` tool (so you see the model choose between tools), deployed to `*.workers.dev` as a Worker named `learn-mcp-step-01`.
+A server with a `greet` tool and a second `get_time` tool (so you see the model choose between tools), deployed to `*.workers.dev` as a Worker named `stockroom-mcp`.
 
 ## Key concepts
 
