@@ -1,0 +1,28 @@
+{
+  "name": "step-01-hello-world",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "wrangler types && tsc"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.8.0",
+    "@modelcontextprotocol/server": "^2.4.0",
+    "agents": "0.34.1",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "^1.10.1",
+    "@cloudflare/vitest-pool-workers": "^0.23.0",
+    "@cloudflare/workers-types": "^5.20261127.1",
+    "@types/node": "^22.13.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.4.6",
+    "vitest": "^4.1.12",
+    "wrangler": "^4.0.0"
+  }
+}
